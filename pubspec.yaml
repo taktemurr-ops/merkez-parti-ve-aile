@@ -13,104 +13,104 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_yasakli_kelime:
     git:
       url: https://github.com/taktemurr-ops/oyun-yasakli-kelime
-      ref: b92814f53b94af374b04bfcfacc7d35fd27c93c6
+      ref: 4b78c192919b3f0b49a29391115ff44a0e188860
   oyun_sessiz_sinema:
     git:
       url: https://github.com/taktemurr-ops/oyun-sessiz-sinema
-      ref: 57fc27cd805bd44e406c6180ed821876683ff6ef
+      ref: 061cccde736b311bb24438509e8ff1d9e0f2a00f
   oyun_ciz_tahmin:
     git:
       url: https://github.com/taktemurr-ops/oyun-ciz-tahmin
-      ref: c8d5215870f1f99105d1b2442e9e75f16ed55038
+      ref: f9856ae742a57229b2564053922d306fb3dfb399
   oyun_ben_kimim:
     git:
       url: https://github.com/taktemurr-ops/oyun-ben-kimim
-      ref: 311d1404d9dc1c052717e1d7e84510c16bc162d2
+      ref: 22fdb33193e461c7db61d304077d388eaea409e4
   oyun_emoji_ipucu:
     git:
       url: https://github.com/taktemurr-ops/oyun-emoji-ipucu
-      ref: 7444e990f466943e3679a0bcc51c8e3648d42fbd
+      ref: 03062ba43cf0233658954d5f7a8c0d49218093b1
   oyun_kirik_kalem:
     git:
       url: https://github.com/taktemurr-ops/oyun-kirik-kalem
-      ref: 59be9d252c823f1fbefccb755f967304f33863e9
+      ref: 4ff011af027744615b0fd8f8aabe77f294e05f82
   oyun_isi_olcer:
     git:
       url: https://github.com/taktemurr-ops/oyun-isi-olcer
-      ref: 3c825814d134930d86ed6214732a97115594be16
+      ref: 07e5cf15bcbf329d48b9bffeda691dfb4d24fd47
   oyun_bomba_kelime:
     git:
       url: https://github.com/taktemurr-ops/oyun-bomba-kelime
-      ref: cc133f544cbfa7d35cca84be20d0a5bf476d603e
+      ref: 0684be2a746e2a18c485f5b6f071d2490944e200
   oyun_bes_saniye:
     git:
       url: https://github.com/taktemurr-ops/oyun-bes-saniye
-      ref: bcced23047d2f6e29aa4a8fa327a692258e790f0
+      ref: 3118063302d58971ab9e9fb7a884172a3ba3225d
   oyun_kim_en_cok:
     git:
       url: https://github.com/taktemurr-ops/oyun-kim-en-cok
-      ref: 32f50ecd51b981e91f3a3ae8af9eef79f355ab82
+      ref: 0910e388f6bcee57fc2f496cba3ec5a12238c40b
   oyun_koylu_vampir:
     git:
       url: https://github.com/taktemurr-ops/oyun-koylu-vampir
-      ref: 3c7b6992fbd1dfcf8c0e28581fdef4deb25685bd
+      ref: 983078c307102f9fee726d2c6838166d0a36e4dc
   oyun_casus_kim:
     git:
       url: https://github.com/taktemurr-ops/oyun-casus-kim
-      ref: 2d339a9b1a1aae33f8aedb018416fcbaefbe5278
+      ref: 5d07c00972b5beffcac9ba82564b0b95568c2fa4
   oyun_aile_bilgi_yarismasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-aile-bilgi-yarismasi
-      ref: 036416f3f50dd2b33a3e2e20de47d189bbdb2dc5
+      ref: f43e2c181cd8aa26a274072b08c05f7b67b6eeb3
   oyun_hizli_parmak:
     git:
       url: https://github.com/taktemurr-ops/oyun-hizli-parmak
-      ref: bafe13de73136d6d66b4b1962c1516323562d1ce
+      ref: 09d25b6139741788c2d8f9b14fe5386e28b6939f
   oyun_hafiza_zinciri:
     git:
       url: https://github.com/taktemurr-ops/oyun-hafiza-zinciri
-      ref: 30d57626f7f5b7a6ee5506c30b056c90b763700a
+      ref: 441c220ee7dfc732cc5ed3a837fe2ba0545f1af9
   oyun_isim_sehir:
     git:
       url: https://github.com/taktemurr-ops/oyun-isim-sehir
-      ref: 7329c5731a834153324d1817c9bf94f7897da4e6
+      ref: ac274901eab57839599e38387ed0e062dfed4fc5
   oyun_dogruluk_cesaret:
     git:
       url: https://github.com/taktemurr-ops/oyun-dogruluk-cesaret
-      ref: 654999b7aa5661fe988f265011f5e7659b9648da
+      ref: 070c40663de2aa9011e400f65c0ac1cd149dee34
   oyun_cevir_bakalim:
     git:
       url: https://github.com/taktemurr-ops/oyun-cevir-bakalim
-      ref: d0120e7623e35f061d832a3aa3f20dc36c508163
+      ref: 9e33e4e25e3831f0b23b7406ae75fe8731b0429b
   oyun_emoji_hikaye:
     git:
       url: https://github.com/taktemurr-ops/oyun-emoji-hikaye
-      ref: 6942d7ed804b895511299ec8ca254d59bbd7959d
+      ref: 3b6874602cd6781e760445128bf17651d090465c
   oyun_skor_tahtasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-skor-tahtasi
-      ref: 665f3b70ecd90035d18f5344b0ab3298b19a8f5d
+      ref: f473adb194b251c55dd0aee2605970d910b9a500
   oyun_dort_kisilik_mini_oyunlar:
     git:
       url: https://github.com/taktemurr-ops/oyun-dort-kisilik-mini-oyunlar
-      ref: dbbcef04fff60b63e5acf319d8e91a2f551af302
+      ref: dd7e7f5d39aba4fd31af8b0bce9ba8d40ce65175
   oyun_hangisini_secerdin:
     git:
       url: https://github.com/taktemurr-ops/oyun-hangisini-secerdin
-      ref: 0c412a809e3408e5bc3a14960a17a7b550fb6ad9
+      ref: 4712cd8cc1a676810f1379ba1fab52a0a9ef746d
   oyun_tek_ipucu:
     git:
       url: https://github.com/taktemurr-ops/oyun-tek-ipucu
-      ref: 72aa2398d4161ccd99d71439dd8ed3db3992d5f3
+      ref: 22efa2cd7e0a6c2adadd6a0936d23636cac68761
   oyun_iki_dogru_bir_yalan:
     git:
       url: https://github.com/taktemurr-ops/oyun-iki-dogru-bir-yalan
-      ref: d6cf6571b8800860bd83cb2392f50fafd380bdd1
+      ref: bcfa367f39794c43429b76729eda8e5ad732b842
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -124,11 +124,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   parti_motoru:
     git:
       url: https://github.com/taktemurr-ops/parti-motoru
-      ref: 27715b54058491ab6e8462bb38e8414d8f2a001a
+      ref: 5bac201f23d7792b6412aa1cd4a078cfce413144
 
 dev_dependencies:
   flutter_test:
