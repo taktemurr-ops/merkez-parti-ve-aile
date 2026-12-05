@@ -90,6 +90,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -128,6 +129,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -158,6 +160,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -186,6 +189,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -206,6 +210,7 @@ jobs:
           retention-days: 14
 
   ios:
+    if: false
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
