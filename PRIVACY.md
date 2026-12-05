@@ -98,6 +98,7 @@ _Son güncelleme / Last updated: 2026-11-29_
 - **Canlı etkinlikler:** Uygulama etkinlik takvimini okur; bu istekte sizinle ilgili bir veri gönderilmez.
 - **Ortak profil:** Bütün oyunlarda toplam XP/seviye cihazda tutulur; bulut hesabı bağlarsanız yalnız sayılar (merkez başına XP, el ve galibiyet sayısı) hesabınızla eşitlenir.
 - **Paylaşım kodları (bulmaca editörü):** Kod yalnız bulmacayı içerir, kişisel veri içermez.
+- **Köylüler ve Gölgeler (çevrimiçi masa):** Roller ve gece/gündüz sonuçları sunucuda (Google Cloud Functions) belirlenir; maçın gizli durumu (roller, gece seçimleri) yalnız sunucuda tutulur, hiçbir oyuncu okuyamaz ve en çok 3 gün sonra silinir. Her oyuncunun cihazına yalnız kendi rolü ve rolünün bildikleri gelir.
 
 ### English
 - **Game settings, house rules, accessibility, season pass, streak shield, replay/analysis:** Stored only on the device inside the game save. Move analysis runs on the device; no moves or analysis are sent to a server.
@@ -105,6 +106,7 @@ _Son güncelleme / Last updated: 2026-11-29_
 - **Live events:** The app reads the event calendar; no data about you is sent with this request.
 - **Shared profile:** Total XP/level across games is kept on the device; if you link a cloud account, only numbers (XP per hub, rounds and wins) sync with your account.
 - **Share codes (puzzle editor):** A code contains only the puzzle, no personal data.
+- **Villagers and Shadows (online table):** Roles and night/day outcomes are decided on the server (Google Cloud Functions); the hidden state of the match (roles, night choices) is kept only on the server, no player can read it, and it is deleted after at most 3 days. Each player's device receives only their own role and what that role knows.
 
 ## Diğer Android mağazaları / Other Android stores
 
